@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "SnapSnack",
+    "slug": "snapsnack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#101010"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SnapSnack requires camera access to scan packaged food barcodes."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#101010"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SnapSnack requires camera access to scan packaged food barcodes."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
